@@ -9,3 +9,9 @@
 @mixin transicion-suave {
     transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
 }
+
+// Estilos compartidos para tarjetas y bloques interactivos.
+%superficie-tarjeta {
+    border-radius: 8px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}

@@ -8,7 +8,7 @@
 }
 
 .feature-item {
-    padding: 20px;
+    padding: $espaciado-base * 1.25;
     background-color: $color-feature;
 
     &:hover {

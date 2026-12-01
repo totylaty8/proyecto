@@ -44,3 +44,33 @@
         background-color: $color-active;
     }
 }
+
+
+// Animación nativa sutil para destacar la acción principal al cargar Inicio.
+@keyframes entrada-suave {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.area-hero .button-link {
+    animation: entrada-suave 0.7s ease-out both;
+    transition: transform 0.25s ease, background-color 0.3s ease;
+
+    &:hover {
+        transform: translateY(-3px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .area-hero .button-link {
+        animation: none;
+        transition: none;
+    }
+}

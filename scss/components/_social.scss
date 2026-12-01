@@ -1,7 +1,9 @@
 @use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
 
 // Estilos básicos de las redes sociales
 .red-social {
+    @extend %superficie-tarjeta;
     background-color: $color-blanco;
     color: $color-texto;
 }

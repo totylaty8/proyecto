@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body class="pagina">
@@ -33,13 +34,13 @@
         </nav>
     </header>
     <main class="container home-grid">
-        <section class="hero-section area-hero">
+        <section class="hero-section area-hero" data-aos="fade-up">
             <p class="eyebrow">Un universo de aventuras</p>
             <h1 class="page-title">Final Fantasy para fanáticos</h1>
             <p>Este sitio es mi práctica de Desarrollo Web y también una forma de trabajar con una temática que me interesa: los juegos de rol y la saga Final Fantasy.</p>
             <a class="button-link" href="pages/proyectos.html">Explorar los juegos</a>
         </section>
-        <section class="content-section area-info">
+        <section class="content-section area-info" data-aos="fade-up">
             <h2 class="section-title">Información</h2>
             <p>Elegí esta saga para el proyecto porque ofrece muchos juegos, personajes y sistemas distintos. Acá reúno una primera selección de información y recursos.</p>
             <ul class="feature-list">
@@ -48,7 +49,7 @@
                 <li class="feature-item">Consejos para avanzar y explorar</li>
             </ul>
         </section>
-        <section class="image-section area-image">
+        <section class="image-section area-image" data-aos="zoom-in">
             <figure class="feature-figure">
                 <img class="feature-image" src="assets/final.jpg" alt="Logo de Final Fantasy">
                 <figcaption>El universo de Final Fantasy</figcaption>
@@ -56,7 +57,7 @@
         </section>
     </main>
 
-    <section class="container gallery-section" aria-label="Galería de Final Fantasy">
+    <section class="container gallery-section" aria-label="Galería de Final Fantasy" data-aos="fade-up">
         <p class="eyebrow">Galería</p>
         <h2 class="section-title">Imágenes del universo Final Fantasy</h2>
         <div id="finalFantasyCarousel" class="carousel slide ff-carousel" data-bs-ride="carousel">
@@ -80,5 +81,9 @@
         <p class="footer-text">&copy; Tomás Onetto - Estudiante de Desarrollo Web</p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 650, once: true, offset: 80 });
+    </script>
 </body>
 </html>

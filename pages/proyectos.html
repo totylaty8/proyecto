@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="../styles/styles.css">
 </head>
 <body class="pagina">
@@ -33,16 +34,16 @@
         </nav>
     </header>
     <main class="container page-content">
-        <section class="page-intro">
+        <section class="page-intro" data-aos="fade-up">
             <p class="eyebrow">Juegos de la franquicia</p>
             <h1 class="page-title">Proyectos</h1>
             <p>En esta página seleccioné algunos títulos clásicos para mostrar diferencias entre sus propuestas y mecánicas.</p>
         </section>
-        <section class="content-section">
+        <section class="content-section" data-aos="fade-up">
             <h2 class="section-title">Algunos títulos para conocer</h2>
             <div class="row g-4 projects-cards">
                 <div class="col-12 col-md-6 col-lg-4">
-                    <article class="card ff-card h-100">
+                    <article class="card ff-card h-100" data-aos="fade-up">
                         <img src="../assets/final.jpg" class="card-img-top" alt="Imagen representativa de Final Fantasy">
                         <div class="card-body">
                             <h3 class="card-title">Final Fantasy</h3>
@@ -51,7 +52,7 @@
                     </article>
                 </div>
                 <div class="col-12 col-md-6 col-lg-4">
-                    <article class="card ff-card h-100">
+                    <article class="card ff-card h-100" data-aos="fade-up">
                         <img src="../assets/2.jpg" class="card-img-top" alt="Imagen de Final Fantasy II">
                         <div class="card-body">
                             <h3 class="card-title">Final Fantasy II</h3>
@@ -60,7 +61,7 @@
                     </article>
                 </div>
                 <div class="col-12 col-md-6 col-lg-4">
-                    <article class="card ff-card h-100">
+                    <article class="card ff-card h-100" data-aos="fade-up">
                         <img src="../assets/4.jpg" class="card-img-top" alt="Imagen de Final Fantasy III">
                         <div class="card-body">
                             <h3 class="card-title">Final Fantasy III</h3>
@@ -75,5 +76,9 @@
         <p class="footer-text">&copy; Tomás Onetto - Proyecto de práctica de Desarrollo Web</p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 650, once: true, offset: 80 });
+    </script>
 </body>
 </html>

@@ -25,3 +25,6 @@ $fuente-titulos: 'Montserrat', Arial, sans-serif;
     --color-texto: #{$color-texto};
     --color-blanco: #{$color-blanco};
 }
+
+// Unidad base para calcular espaciados del proyecto.
+$espaciado-base: 16px;

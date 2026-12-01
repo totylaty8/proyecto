@@ -6,6 +6,11 @@
   --color-blanco: #FFFFFF;
 }
 
+.service-card, .red-social {
+  border-radius: 8px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -296,6 +301,30 @@ button:focus-visible {
   background-color: #7D2D22;
 }
 
+@keyframes entrada-suave {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.area-hero .button-link {
+  animation: entrada-suave 0.7s ease-out both;
+  transition: transform 0.25s ease, background-color 0.3s ease;
+}
+.area-hero .button-link:hover {
+  transform: translateY(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .area-hero .button-link {
+    animation: none;
+    transition: none;
+  }
+}
 .feature-list {
   display: flex;
   flex-direction: column;
@@ -556,7 +585,6 @@ button:focus-visible {
   border-radius: 8px;
   background-color: #FFFFFF;
   box-shadow: 0 4px 12px rgba(29, 53, 87, 0.08);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 .service-card:hover {
   transform: translateY(-4px);
@@ -604,5 +632,13 @@ button:focus-visible {
   .faq-image,
   .contact-image {
     padding: 12px;
+  }
+}
+@media (min-width: 1024px) {
+  .about-layout {
+    gap: 32px;
+  }
+  .service-card {
+    padding: 28px;
   }
 }
