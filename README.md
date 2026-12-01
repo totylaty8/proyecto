@@ -65,3 +65,8 @@ Bootstrap continúa integrado mediante CDN y se conservan los archivos HTML orig
 Objetivo
 
 Practicar la organización de estilos mediante SCSS, el uso de variables, mixins, anidamiento y diseño responsive.
+Última entrega del módulo
+
+Se incorporaron animaciones nativas con CSS y animaciones al desplazarse mediante AOS 2.3.4, integrado por CDN en las seis páginas HTML vigentes. También se amplió el uso de SCSS con un placeholder reutilizable aplicado mediante @extend, un mixin con parámetro, variables y operaciones aritméticas. Se mantuvo el enfoque mobile-first y se revisaron los estilos en los breakpoints de 768px y 1024px.
+
+La página duplicada pages/sobremi.html fue eliminada. La versión vigente es pages/sobre-mi.html.
