@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Proyectos - Proyecto de práctica sobre la saga Final Fantasy.">
-    <title>Proyectos | Final Fantasy para fanáticos</title>
+    <meta name="description" content="Conocé algunos juegos clásicos de Final Fantasy: el primer título de la saga, Final Fantasy II y Final Fantasy III, con información sobre sus historias y mecánicas.">
+    <title>Juegos clásicos de Final Fantasy | Proyectos</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
 </head>
 <body class="pagina">
     <header class="site-header p-0">
-        <nav class="navbar navbar-expand-lg navbar-dark ff-navbar">
+        <nav class="navbar navbar-expand-lg navbar-dark ff-navbar" aria-label="Navegación principal">
             <div class="container-fluid">
                 <a class="navbar-brand site-logo" href="../index.html">Final Fantasy para fanáticos</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFinalFantasy" aria-controls="navbarFinalFantasy" aria-expanded="false" aria-label="Abrir o cerrar navegación">
@@ -26,7 +26,7 @@
                         <li class="nav-item"><a class="nav-link" href="sobre-mi.html">Sobre mí</a></li>
                         <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
                         <li class="nav-item"><a class="nav-link active" href="proyectos.html" aria-current="page">Proyectos</a></li>
-                        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link" href="faq.html">Preguntas frecuentes</a></li>
                         <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
                     </ul>
                 </div>
@@ -34,17 +34,17 @@
         </nav>
     </header>
     <main class="container page-content">
-        <section class="page-intro" data-aos="fade-up">
+        <section class="page-intro" aria-labelledby="titulo-principal" data-aos="fade-up">
             <p class="eyebrow">Juegos de la franquicia</p>
-            <h1 class="page-title">Proyectos</h1>
-            <p>En esta página seleccioné algunos títulos clásicos para mostrar diferencias entre sus propuestas y mecánicas.</p>
+            <h1 class="page-title" id="titulo-principal">Juegos clásicos de Final Fantasy</h1>
+            <p>En esta página seleccioné algunos títulos clásicos para mostrar diferencias entre sus historias, personajes y mecánicas de juego.</p>
         </section>
-        <section class="content-section" data-aos="fade-up">
-            <h2 class="section-title">Algunos títulos para conocer</h2>
+        <section class="content-section" aria-labelledby="titulo-juegos" data-aos="fade-up">
+            <h2 class="section-title" id="titulo-juegos">Tres juegos de Final Fantasy para conocer</h2>
             <div class="row g-4 projects-cards">
                 <div class="col-12 col-md-6 col-lg-4">
                     <article class="card ff-card h-100" data-aos="fade-up">
-                        <img src="../assets/final.jpg" class="card-img-top" alt="Imagen representativa de Final Fantasy">
+                        <img src="../assets/logo-final-fantasy.jpg" class="card-img-top" alt="Logotipo del primer juego de la saga Final Fantasy">
                         <div class="card-body">
                             <h3 class="card-title">Final Fantasy</h3>
                             <p class="card-text">El primer juego de la serie presenta un grupo de Guerreros de la Luz que debe restaurar el equilibrio de los cristales.</p>
@@ -53,16 +53,16 @@
                 </div>
                 <div class="col-12 col-md-6 col-lg-4">
                     <article class="card ff-card h-100" data-aos="fade-up">
-                        <img src="../assets/2.jpg" class="card-img-top" alt="Imagen de Final Fantasy II">
+                        <img src="../assets/final-fantasy-ii.jpg" class="card-img-top" alt="Ilustración promocional de Final Fantasy II con el título y los personajes">
                         <div class="card-body">
                             <h3 class="card-title">Final Fantasy II</h3>
-                            <p class="card-text">Esta entrega sigue a un grupo de jóvenes que se enfrenta al Imperio. Su progresión permite mejorar atributos usando las acciones durante los combates.</p>
+                            <p class="card-text">Esta entrega sigue a un grupo de jóvenes que se enfrenta al Imperio. Su progresión permite mejorar atributos mediante las acciones realizadas durante los combates.</p>
                         </div>
                     </article>
                 </div>
                 <div class="col-12 col-md-6 col-lg-4">
                     <article class="card ff-card h-100" data-aos="fade-up">
-                        <img src="../assets/4.jpg" class="card-img-top" alt="Imagen de Final Fantasy III">
+                        <img src="../assets/final-fantasy-iii.jpg" class="card-img-top" alt="Imagen promocional de Final Fantasy III con el título y sus personajes">
                         <div class="card-body">
                             <h3 class="card-title">Final Fantasy III</h3>
                             <p class="card-text">Uno de sus elementos más conocidos es el sistema de trabajos, que permite cambiar el rol de los personajes según las necesidades del equipo.</p>
@@ -73,7 +73,7 @@
         </section>
     </main>
     <footer class="site-footer">
-        <p class="footer-text">&copy; Tomás Onetto - Proyecto de práctica de Desarrollo Web</p>
+        <p class="footer-text">&copy; Tomás Onetto - Estudiante de Desarrollo Web</p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>

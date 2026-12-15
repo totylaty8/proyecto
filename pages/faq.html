@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Preguntas frecuentes - Proyecto de práctica sobre la saga Final Fantasy.">
-    <title>Preguntas frecuentes | Final Fantasy para fanáticos</title>
+    <meta name="description" content="Encontrá respuestas sobre los juegos de Final Fantasy: orden para jugar, sistema de trabajos, preparación para jefes y misiones secundarias.">
+    <title>Preguntas frecuentes sobre Final Fantasy | Guía para jugadores</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
@@ -14,7 +14,7 @@
 </head>
 <body class="pagina pagina-faq">
     <header class="site-header p-0">
-        <nav class="navbar navbar-expand-lg navbar-dark ff-navbar">
+        <nav class="navbar navbar-expand-lg navbar-dark ff-navbar" aria-label="Navegación principal">
             <div class="container-fluid">
                 <a class="navbar-brand site-logo" href="../index.html">Final Fantasy para fanáticos</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFinalFantasy" aria-controls="navbarFinalFantasy" aria-expanded="false" aria-label="Abrir o cerrar navegación">
@@ -26,7 +26,7 @@
                         <li class="nav-item"><a class="nav-link" href="sobre-mi.html">Sobre mí</a></li>
                         <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
                         <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
-                        <li class="nav-item"><a class="nav-link active" href="faq.html" aria-current="page">FAQ</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="faq.html" aria-current="page">Preguntas frecuentes</a></li>
                         <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
                     </ul>
                 </div>
@@ -34,25 +34,25 @@
         </nav>
     </header>
     <main class="container page-content">
-        <section class="page-intro" data-aos="fade-up">
+        <section class="page-intro" aria-labelledby="titulo-principal" data-aos="fade-up">
             <p class="eyebrow">Dudas habituales</p>
-            <h1 class="page-title">Preguntas frecuentes</h1>
-            <p>Algunas respuestas generales para quienes están empezando con los juegos de rol de la saga.</p>
+            <h1 class="page-title" id="titulo-principal">Preguntas frecuentes sobre Final Fantasy</h1>
+            <p>Respuestas generales para quienes están empezando con los juegos de rol de la saga Final Fantasy.</p>
         </section>
-        <section class="content-section" data-aos="fade-up">
-            <h2 class="section-title">Sobre cómo jugar</h2>
+        <section class="content-section" aria-labelledby="titulo-como-jugar" data-aos="fade-up">
+            <h2 class="section-title" id="titulo-como-jugar">Cómo jugar los títulos de Final Fantasy</h2>
             <div class="accordion" id="faqAccordion">
                 <div class="accordion-item">
                     <h3 class="accordion-header" id="headingStart">
                         <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseStart" aria-expanded="true" aria-controls="collapseStart">¿Tengo que jugar los Final Fantasy en orden?</button>
                     </h3>
                     <div id="collapseStart" class="accordion-collapse collapse show" aria-labelledby="headingStart" data-bs-parent="#faqAccordion">
-                        <div class="accordion-body">En general, no. La mayoría de los títulos numerados cuentan historias y presentan mundos propios. Podés empezar por el que más te llame la atención.</div>
+                        <div class="accordion-body">En general, no. La mayoría de los títulos numerados cuentan historias y presentan mundos propios. Podés empezar por el juego que más te llame la atención.</div>
                     </div>
                 </div>
                 <div class="accordion-item">
                     <h3 class="accordion-header" id="headingJobs">
-                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseJobs" aria-expanded="false" aria-controls="collapseJobs">¿Qué es el sistema de trabajos?</button>
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseJobs" aria-expanded="false" aria-controls="collapseJobs">¿Qué es el sistema de trabajos de Final Fantasy?</button>
                     </h3>
                     <div id="collapseJobs" class="accordion-collapse collapse" aria-labelledby="headingJobs" data-bs-parent="#faqAccordion">
                         <div class="accordion-body">Es una mecánica que aparece en algunas entregas, como Final Fantasy III. Permite asignar roles, por ejemplo guerrero o mago, y cambiar la forma de jugar con cada personaje.</div>
@@ -68,21 +68,21 @@
                 </div>
                 <div class="accordion-item">
                     <h3 class="accordion-header" id="headingOptional">
-                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOptional" aria-expanded="false" aria-controls="collapseOptional">¿Qué son las misiones secundarias?</button>
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOptional" aria-expanded="false" aria-controls="collapseOptional">¿Qué son las misiones secundarias en los juegos de rol?</button>
                     </h3>
                     <div id="collapseOptional" class="accordion-collapse collapse" aria-labelledby="headingOptional" data-bs-parent="#faqAccordion">
-                        <div class="accordion-body">Son actividades que no siempre hacen falta para terminar la historia principal. Pueden ofrecer objetos, desafíos o conocer mejor algunos personajes y lugares.</div>
+                        <div class="accordion-body">Son actividades que no siempre hacen falta para terminar la historia principal. Pueden ofrecer objetos, desafíos o permitir conocer mejor algunos personajes y lugares.</div>
                     </div>
                 </div>
             </div>
         </section>
         <figure class="feature-figure faq-image">
-            <img class="feature-image" src="../assets/guide.jpg" alt="Imagen relacionada con las guías de juego">
-            <figcaption>Antes de un desafío, revisar el equipo puede hacer la diferencia.</figcaption>
+            <img class="feature-image" src="../assets/guia-final-fantasy.jpg" alt="Portada de una guía de referencia de Final Fantasy utilizada para consultar consejos de juego">
+            <figcaption>Antes de un desafío, revisar el equipo y las estrategias puede hacer la diferencia.</figcaption>
         </figure>
     </main>
     <footer class="site-footer">
-        <p class="footer-text">&copy; Tomás Onetto - Proyecto de práctica de Desarrollo Web</p>
+        <p class="footer-text">&copy; Tomás Onetto - Estudiante de Desarrollo Web</p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
